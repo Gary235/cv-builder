@@ -1,0 +1,34 @@
+{
+  "basics": {"name": "Camila Torres", "email": "camila@example.com", "phone": "+57 300 000 0000", "location": "Bogotá, Colombia",
+    "headline": "Ingeniera de software full-stack y datos", "summary": "Ingeniera de software con experiencia en fintech y e-commerce en LATAM.",
+    "links": ["linkedin.com/in/camila-torres"], "languages": [{"name": "Español", "level": "nativo"}, {"name": "Inglés", "level": "avanzado"}]},
+  "experience": [
+    {"id": "e1", "company": "PagoFácil", "role": "Senior Backend Engineer", "location": "Bogotá", "start": "2021-03", "end": "",
+     "skills": ["Python", "FastAPI", "PostgreSQL", "Docker", "AWS"],
+     "achievements": [
+       {"id": "a1", "text": "Diseñé APIs REST en FastAPI que procesan 2 millones de transacciones mensuales", "metric": "", "skills": ["FastAPI", "REST"]},
+       {"id": "a2", "text": "Reduje el tiempo de consultas en PostgreSQL en 45% mediante índices y particionado", "metric": "", "skills": ["PostgreSQL", "SQL"]},
+       {"id": "a3", "text": "Migré servicios a Docker y AWS, bajando costos de infraestructura 30%", "metric": "", "skills": ["Docker", "AWS"]},
+       {"id": "a4", "text": "Lideré un equipo de 4 desarrolladores con metodologías ágiles (Scrum)", "metric": "", "skills": ["Scrum", "Liderazgo"]},
+       {"id": "a5", "text": "Implementé pruebas automatizadas con pytest y CI/CD, reduciendo bugs en producción 25%", "metric": "", "skills": ["pytest", "CI/CD"]}]},
+    {"id": "e2", "company": "TiendaMX", "role": "Desarrolladora Full-stack", "location": "Ciudad de México", "start": "2018-06", "end": "2021-02",
+     "skills": ["JavaScript", "React", "Node.js", "MySQL"],
+     "achievements": [
+       {"id": "a6", "text": "Construí el checkout en React que aumentó la conversión 12%", "metric": "", "skills": ["React"]},
+       {"id": "a7", "text": "Desarrollé microservicios en Node.js para inventario con 99.9% de disponibilidad", "metric": "", "skills": ["Node.js", "Microservicios"]},
+       {"id": "a8", "text": "Automaticé reportes en Excel y Power BI para el equipo de ventas, ahorrando 10 horas semanales", "metric": "", "skills": ["Excel", "Power BI"]}]}
+  ],
+  "skills": [
+    {"name": "Python", "level": "expert"}, {"name": "FastAPI", "level": "advanced"}, {"name": "PostgreSQL", "level": "advanced"},
+    {"name": "SQL", "level": "advanced"}, {"name": "Docker", "level": "advanced"}, {"name": "AWS", "level": "intermediate"},
+    {"name": "JavaScript", "level": "advanced"}, {"name": "React", "level": "advanced"}, {"name": "Node.js", "level": "intermediate"},
+    {"name": "MySQL", "level": "intermediate"}, {"name": "Git", "level": "advanced"}, {"name": "Scrum", "level": "advanced"},
+    {"name": "Excel", "level": "advanced"}, {"name": "Power BI", "level": "intermediate"}, {"name": "Inglés", "level": "advanced"},
+    {"name": "Liderazgo", "level": "intermediate"}
+  ],
+  "projects": [
+    {"id": "p1", "name": "Pipeline de datos abierto", "description": "ETL con Airflow y Python para datos públicos de transporte", "url": "github.com/camila/etl",
+     "skills": ["Python", "Airflow", "ETL"], "achievements": [{"id": "pa1", "text": "Procesa 500 mil registros diarios", "metric": "", "skills": []}]}
+  ],
+  "education": [{"id": "ed1", "institution": "Universidad Nacional de Colombia", "degree": "Ingeniería de Sistemas", "start": "2013", "end": "2018"}]
+}

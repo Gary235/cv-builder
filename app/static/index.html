@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#faf7f0">
+<title>CV Tailor</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 fill=%27%23faf7f0%27/%3E%3Crect x=%273%27 y=%2711%27 width=%2710%27 height=%272%27 fill=%27%231f3a5f%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<div class="screen">
+<header>
+  <div class="brand">
+    <h1 id="title"></h1>
+    <p id="tagline" class="muted"></p>
+  </div>
+  <div class="right">
+    <span id="mode" class="badge" role="status"></span>
+    <label class="sr" for="ui-lang">Language / Idioma</label>
+    <select id="ui-lang"><option value="es">Español</option><option value="en">English</option></select>
+  </div>
+</header>
+<nav id="tabs" aria-label="Main"></nav>
+<main id="view" tabindex="-1"></main>
+<footer id="foot"></footer>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

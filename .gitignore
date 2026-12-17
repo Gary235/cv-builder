@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/*.json
+.env
+eval/results*.json
+
+# local tooling / runtime
+.omc/
+logs/
+*.pid
+.venv/
+__pycache__/
+*.db
+*.db-*
+*.log
